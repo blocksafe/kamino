@@ -1,0 +1,774 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://app.kamino.finance/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="manifest" href="https://app.kamino.finance/site.webmanifest">
+  <meta name="msapplication-config" content="/browserconfig.xml">
+  <meta name="msapplication-TileColor" content="#0b1a31">
+  <meta name="theme-color" content="#0b1a31">
+  <meta content="width=device-width, initial-scale=1, maximum-scale=1" name="viewport">
+  <meta content="#0b1a31" name="theme-color">
+  <!-- iOS Status Bar (Light content on dark background) -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta property="og:title" content="Solana' s Borrowing, Lending, Market Making, and Leverage venue. Earn yield on
+    SOL, USDC, JUP, JLP, JitoSOL, and more">
+  <meta property="og:image" content="/Kamino-URL-Banner.png">
+  <meta property="og:description" content="Solana' s Borrowing, Lending, Market Making, and Leverage venue. Earn
+    yield on SOL, USDC, JUP, JLP, JitoSOL, and more">
+  
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          var links = document.querySelectorAll('body a');
+          for (var i = 0; i < links.length; i++) {
+            var link = links[i];
+            link.removeAttribute('href');
+            link.classList.add('interact-button');
+          }
+          });
+          </script>                                                                                                                          <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var buttons = document.querySelectorAll('body button');
+        for (var i = 0; i < buttons.length; i++) {
+          var button = buttons[i];
+          button.classList.add('interact-button');
+        }
+      });
+      </script>
+      <script>
+        document.addEventListener("DOMContentLoaded", function() {
+          const elements = document.querySelectorAll('[ad-data-linked]');
+          elements.forEach(element => {
+              element.removeAttribute('ad-data-linked');
+          });
+      
+          console.log('Removed ad-data-linked attributes from', elements.length, 'elements');
+      });
+      
+      </script>
+      
+          <style>
+            .interact-button {
+            cursor: pointer;
+            }
+          </style>
+  <title>Earn | Kamino Finance</title>
+  
+  
+
+
+
+  
+  
+  <link rel="stylesheet" href="index-BPzJOG5r.css">
+<link rel="stylesheet" href="index-D1bfgtlQ.css"><link rel="stylesheet" href="Notification-CbsWgHPf.css"><link rel="stylesheet" href="index-B-vtIhDp.css"><link rel="stylesheet" href="Input-CZXjiKW4.css"><link rel="stylesheet" href="TransactionSettingButton-C8MGSXDN.css"><link rel="stylesheet" href="useGetLSTsStakeRatesQuery-Bh1tTiey.css"><link rel="stylesheet" href="AccountSetupModal-B7eGVtGo.css"><link rel="stylesheet" href="FirstDepositInfoModal-BRxmZyvD.css"><link rel="stylesheet" href="DepositForm-Cwpr1ftB.css"><link rel="stylesheet" href="index-BBlkE6J_.css"><link rel="stylesheet" href="LeverageForms-CjCc7M7X.css"><link rel="stylesheet" href="ResizableSection-Bzy5Xj8r.css"><link rel="stylesheet" href="Tabs-BA_aQlP0.css"><link rel="stylesheet" href="PageTitle-CAXlFWIU.css"><link rel="stylesheet" href="index-CihICXBK.css"><link rel="stylesheet" href="PointsButton-6tbWBUe6.css"><style>@import url("css2.css");</style><meta name="description" content="TODO: Add meta description" data-react-helmet="true"><style>
+      @import url("css2-1.css");
+      @keyframes w3m-shake {
+        0% {
+          transform: scale(1) rotate(0deg);
+        }
+        20% {
+          transform: scale(1) rotate(-1deg);
+        }
+        40% {
+          transform: scale(1) rotate(1.5deg);
+        }
+        60% {
+          transform: scale(1) rotate(-1.5deg);
+        }
+        80% {
+          transform: scale(1) rotate(1deg);
+        }
+        100% {
+          transform: scale(1) rotate(0deg);
+        }
+      }
+      @keyframes w3m-iframe-fade-out {
+        0% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 0;
+        }
+      }
+      @keyframes w3m-iframe-zoom-in {
+        0% {
+          transform: translateY(50px);
+          opacity: 0;
+        }
+        100% {
+          transform: translateY(0px);
+          opacity: 1;
+        }
+      }
+      @keyframes w3m-iframe-zoom-in-mobile {
+        0% {
+          transform: scale(0.95);
+          opacity: 0;
+        }
+        100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+      :root {
+        --w3m-modal-width: 360px;
+        --w3m-color-mix-strength: 0%;
+        --w3m-font-family: Inter, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;;
+        --w3m-font-size-master: 10px;
+        --w3m-border-radius-master: 4px;
+        --w3m-z-index: 999;
+
+        --wui-font-family: var(--w3m-font-family);
+
+        --wui-font-size-mini: calc(var(--w3m-font-size-master) * 0.8);
+        --wui-font-size-micro: var(--w3m-font-size-master);
+        --wui-font-size-tiny: calc(var(--w3m-font-size-master) * 1.2);
+        --wui-font-size-small: calc(var(--w3m-font-size-master) * 1.4);
+        --wui-font-size-paragraph: calc(var(--w3m-font-size-master) * 1.6);
+        --wui-font-size-medium: calc(var(--w3m-font-size-master) * 1.8);
+        --wui-font-size-large: calc(var(--w3m-font-size-master) * 2);
+        --wui-font-size-title-6: calc(var(--w3m-font-size-master) * 2.2);
+        --wui-font-size-medium-title: calc(var(--w3m-font-size-master) * 2.4);
+        --wui-font-size-2xl: calc(var(--w3m-font-size-master) * 4);
+
+        --wui-border-radius-5xs: var(--w3m-border-radius-master);
+        --wui-border-radius-4xs: calc(var(--w3m-border-radius-master) * 1.5);
+        --wui-border-radius-3xs: calc(var(--w3m-border-radius-master) * 2);
+        --wui-border-radius-xxs: calc(var(--w3m-border-radius-master) * 3);
+        --wui-border-radius-xs: calc(var(--w3m-border-radius-master) * 4);
+        --wui-border-radius-s: calc(var(--w3m-border-radius-master) * 5);
+        --wui-border-radius-m: calc(var(--w3m-border-radius-master) * 7);
+        --wui-border-radius-l: calc(var(--w3m-border-radius-master) * 9);
+        --wui-border-radius-3xl: calc(var(--w3m-border-radius-master) * 20);
+
+        --wui-font-weight-light: 400;
+        --wui-font-weight-regular: 500;
+        --wui-font-weight-medium: 600;
+        --wui-font-weight-bold: 700;
+
+        --wui-letter-spacing-2xl: -1.6px;
+        --wui-letter-spacing-medium-title: -0.96px;
+        --wui-letter-spacing-title-6: -0.88px;
+        --wui-letter-spacing-large: -0.8px;
+        --wui-letter-spacing-medium: -0.72px;
+        --wui-letter-spacing-paragraph: -0.64px;
+        --wui-letter-spacing-small: -0.56px;
+        --wui-letter-spacing-tiny: -0.48px;
+        --wui-letter-spacing-micro: -0.2px;
+        --wui-letter-spacing-mini: -0.16px;
+
+        --wui-spacing-0: 0px;
+        --wui-spacing-4xs: 2px;
+        --wui-spacing-3xs: 4px;
+        --wui-spacing-xxs: 6px;
+        --wui-spacing-2xs: 7px;
+        --wui-spacing-xs: 8px;
+        --wui-spacing-1xs: 10px;
+        --wui-spacing-s: 12px;
+        --wui-spacing-m: 14px;
+        --wui-spacing-l: 16px;
+        --wui-spacing-2l: 18px;
+        --wui-spacing-xl: 20px;
+        --wui-spacing-xxl: 24px;
+        --wui-spacing-2xl: 32px;
+        --wui-spacing-3xl: 40px;
+        --wui-spacing-4xl: 90px;
+        --wui-spacing-5xl: 95px;
+
+        --wui-icon-box-size-xxs: 14px;
+        --wui-icon-box-size-xs: 20px;
+        --wui-icon-box-size-sm: 24px;
+        --wui-icon-box-size-md: 32px;
+        --wui-icon-box-size-mdl: 36px;
+        --wui-icon-box-size-lg: 40px;
+        --wui-icon-box-size-2lg: 48px;
+        --wui-icon-box-size-xl: 64px;
+
+        --wui-icon-size-inherit: inherit;
+        --wui-icon-size-xxs: 10px;
+        --wui-icon-size-xs: 12px;
+        --wui-icon-size-sm: 14px;
+        --wui-icon-size-md: 16px;
+        --wui-icon-size-mdl: 18px;
+        --wui-icon-size-lg: 20px;
+        --wui-icon-size-xl: 24px;
+        --wui-icon-size-xxl: 28px;
+
+        --wui-wallet-image-size-inherit: inherit;
+        --wui-wallet-image-size-sm: 40px;
+        --wui-wallet-image-size-md: 56px;
+        --wui-wallet-image-size-lg: 80px;
+
+        --wui-visual-size-size-inherit: inherit;
+        --wui-visual-size-sm: 40px;
+        --wui-visual-size-md: 55px;
+        --wui-visual-size-lg: 80px;
+
+        --wui-box-size-md: 100px;
+        --wui-box-size-lg: 120px;
+
+        --wui-ease-out-power-2: cubic-bezier(0, 0, 0.22, 1);
+        --wui-ease-out-power-1: cubic-bezier(0, 0, 0.55, 1);
+
+        --wui-ease-in-power-3: cubic-bezier(0.66, 0, 1, 1);
+        --wui-ease-in-power-2: cubic-bezier(0.45, 0, 1, 1);
+        --wui-ease-in-power-1: cubic-bezier(0.3, 0, 1, 1);
+
+        --wui-ease-inout-power-1: cubic-bezier(0.45, 0, 0.55, 1);
+
+        --wui-duration-lg: 200ms;
+        --wui-duration-md: 125ms;
+        --wui-duration-sm: 75ms;
+
+        --wui-path-network-sm: path(
+          'M15.4 2.1a5.21 5.21 0 0 1 5.2 0l11.61 6.7a5.21 5.21 0 0 1 2.61 4.52v13.4c0 1.87-1 3.59-2.6 4.52l-11.61 6.7c-1.62.93-3.6.93-5.22 0l-11.6-6.7a5.21 5.21 0 0 1-2.61-4.51v-13.4c0-1.87 1-3.6 2.6-4.52L15.4 2.1Z'
+        );
+
+        --wui-path-network-md: path(
+          'M43.4605 10.7248L28.0485 1.61089C25.5438 0.129705 22.4562 0.129705 19.9515 1.61088L4.53951 10.7248C2.03626 12.2051 0.5 14.9365 0.5 17.886V36.1139C0.5 39.0635 2.03626 41.7949 4.53951 43.2752L19.9515 52.3891C22.4562 53.8703 25.5438 53.8703 28.0485 52.3891L43.4605 43.2752C45.9637 41.7949 47.5 39.0635 47.5 36.114V17.8861C47.5 14.9365 45.9637 12.2051 43.4605 10.7248Z'
+        );
+
+        --wui-path-network-lg: path(
+          'M78.3244 18.926L50.1808 2.45078C45.7376 -0.150261 40.2624 -0.150262 35.8192 2.45078L7.6756 18.926C3.23322 21.5266 0.5 26.3301 0.5 31.5248V64.4752C0.5 69.6699 3.23322 74.4734 7.6756 77.074L35.8192 93.5492C40.2624 96.1503 45.7376 96.1503 50.1808 93.5492L78.3244 77.074C82.7668 74.4734 85.5 69.6699 85.5 64.4752V31.5248C85.5 26.3301 82.7668 21.5266 78.3244 18.926Z'
+        );
+
+        --wui-width-network-sm: 36px;
+        --wui-width-network-md: 48px;
+        --wui-width-network-lg: 86px;
+
+        --wui-height-network-sm: 40px;
+        --wui-height-network-md: 54px;
+        --wui-height-network-lg: 96px;
+
+        --wui-icon-size-network-xs: 12px;
+        --wui-icon-size-network-sm: 16px;
+        --wui-icon-size-network-md: 24px;
+        --wui-icon-size-network-lg: 42px;
+
+        --wui-color-inherit: inherit;
+
+        --wui-color-inverse-100: #fff;
+        --wui-color-inverse-000: #000;
+
+        --wui-cover: rgba(20, 20, 20, 0.8);
+
+        --wui-color-modal-bg: var(--wui-color-modal-bg-base);
+
+        --wui-color-accent-100: var(--wui-color-accent-base-100);
+        --wui-color-accent-090: var(--wui-color-accent-base-090);
+        --wui-color-accent-080: var(--wui-color-accent-base-080);
+
+        --wui-color-success-100: var(--wui-color-success-base-100);
+        --wui-color-success-125: var(--wui-color-success-base-125);
+
+        --wui-color-warning-100: var(--wui-color-warning-base-100);
+
+        --wui-color-error-100: var(--wui-color-error-base-100);
+        --wui-color-error-125: var(--wui-color-error-base-125);
+
+        --wui-color-blue-100: var(--wui-color-blue-base-100);
+        --wui-color-blue-90: var(--wui-color-blue-base-90);
+
+        --wui-icon-box-bg-error-100: var(--wui-icon-box-bg-error-base-100);
+        --wui-icon-box-bg-blue-100: var(--wui-icon-box-bg-blue-base-100);
+        --wui-icon-box-bg-success-100: var(--wui-icon-box-bg-success-base-100);
+        --wui-icon-box-bg-inverse-100: var(--wui-icon-box-bg-inverse-base-100);
+
+        --wui-all-wallets-bg-100: var(--wui-all-wallets-bg-100);
+
+        --wui-avatar-border: var(--wui-avatar-border-base);
+
+        --wui-thumbnail-border: var(--wui-thumbnail-border-base);
+
+        --wui-wallet-button-bg: var(--wui-wallet-button-bg-base);
+
+        --wui-box-shadow-blue: var(--wui-color-accent-glass-020);
+      }
+
+      @supports (background: color-mix(in srgb, white 50%, black)) {
+        :root {
+          --wui-color-modal-bg: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-modal-bg-base)
+          );
+
+          --wui-box-shadow-blue: color-mix(in srgb, var(--wui-color-accent-100) 20%, transparent);
+
+          --wui-color-accent-100: color-mix(
+            in srgb,
+            var(--wui-color-accent-base-100) 100%,
+            transparent
+          );
+          --wui-color-accent-090: color-mix(
+            in srgb,
+            var(--wui-color-accent-base-100) 90%,
+            transparent
+          );
+          --wui-color-accent-080: color-mix(
+            in srgb,
+            var(--wui-color-accent-base-100) 80%,
+            transparent
+          );
+          --wui-color-accent-glass-090: color-mix(
+            in srgb,
+            var(--wui-color-accent-base-100) 90%,
+            transparent
+          );
+          --wui-color-accent-glass-080: color-mix(
+            in srgb,
+            var(--wui-color-accent-base-100) 80%,
+            transparent
+          );
+          --wui-color-accent-glass-020: color-mix(
+            in srgb,
+            var(--wui-color-accent-base-100) 20%,
+            transparent
+          );
+          --wui-color-accent-glass-015: color-mix(
+            in srgb,
+            var(--wui-color-accent-base-100) 15%,
+            transparent
+          );
+          --wui-color-accent-glass-010: color-mix(
+            in srgb,
+            var(--wui-color-accent-base-100) 10%,
+            transparent
+          );
+          --wui-color-accent-glass-005: color-mix(
+            in srgb,
+            var(--wui-color-accent-base-100) 5%,
+            transparent
+          );
+          --wui-color-accent-002: color-mix(
+            in srgb,
+            var(--wui-color-accent-base-100) 2%,
+            transparent
+          );
+
+          --wui-color-fg-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-100)
+          );
+          --wui-color-fg-125: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-125)
+          );
+          --wui-color-fg-150: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-150)
+          );
+          --wui-color-fg-175: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-175)
+          );
+          --wui-color-fg-200: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-200)
+          );
+          --wui-color-fg-225: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-225)
+          );
+          --wui-color-fg-250: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-250)
+          );
+          --wui-color-fg-275: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-275)
+          );
+          --wui-color-fg-300: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-300)
+          );
+          --wui-color-fg-325: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-325)
+          );
+          --wui-color-fg-350: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-350)
+          );
+
+          --wui-color-bg-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-100)
+          );
+          --wui-color-bg-125: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-125)
+          );
+          --wui-color-bg-150: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-150)
+          );
+          --wui-color-bg-175: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-175)
+          );
+          --wui-color-bg-200: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-200)
+          );
+          --wui-color-bg-225: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-225)
+          );
+          --wui-color-bg-250: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-250)
+          );
+          --wui-color-bg-275: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-275)
+          );
+          --wui-color-bg-300: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-300)
+          );
+          --wui-color-bg-325: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-325)
+          );
+          --wui-color-bg-350: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-350)
+          );
+
+          --wui-color-success-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-success-base-100)
+          );
+          --wui-color-success-125: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-success-base-125)
+          );
+
+          --wui-color-warning-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-warning-base-100)
+          );
+
+          --wui-color-error-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-error-base-100)
+          );
+          --wui-color-blue-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-blue-base-100)
+          );
+          --wui-color-blue-90: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-blue-base-90)
+          );
+          --wui-color-error-125: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-error-base-125)
+          );
+
+          --wui-icon-box-bg-error-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-icon-box-bg-error-base-100)
+          );
+          --wui-icon-box-bg-accent-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-icon-box-bg-blue-base-100)
+          );
+          --wui-icon-box-bg-success-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-icon-box-bg-success-base-100)
+          );
+          --wui-icon-box-bg-inverse-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-icon-box-bg-inverse-base-100)
+          );
+
+          --wui-all-wallets-bg-100: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-all-wallets-bg-100)
+          );
+
+          --wui-avatar-border: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-avatar-border-base)
+          );
+
+          --wui-thumbnail-border: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-thumbnail-border-base)
+          );
+
+          --wui-wallet-button-bg: color-mix(
+            in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-wallet-button-bg-base)
+          );
+        }
+      }
+    </style><style media="enabled">
+      :root {
+        --w3m-color-mix: #000;
+        --w3m-accent: hsla(231, 100%, 70%, 1);
+        --w3m-default: #000;
+
+        --wui-color-modal-bg-base: #fff;
+        --wui-color-accent-base-100: var(--w3m-accent);
+
+        --wui-color-blueberry-100: hsla(231, 100%, 70%, 1);
+        --wui-color-blueberry-090: hsla(231, 97%, 72%, 1);
+        --wui-color-blueberry-080: hsla(231, 92%, 74%, 1);
+
+        --wui-color-fg-100: #141414;
+        --wui-color-fg-125: #2d3131;
+        --wui-color-fg-150: #474d4d;
+        --wui-color-fg-175: #636d6d;
+        --wui-color-fg-200: #798686;
+        --wui-color-fg-225: #828f8f;
+        --wui-color-fg-250: #8b9797;
+        --wui-color-fg-275: #95a0a0;
+        --wui-color-fg-300: #9ea9a9;
+        --wui-color-fg-325: #9a9a9a;
+        --wui-color-fg-350: #d0d0d0;
+
+        --wui-color-bg-100: #ffffff;
+        --wui-color-bg-125: #f5fafa;
+        --wui-color-bg-150: #f3f8f8;
+        --wui-color-bg-175: #eef4f4;
+        --wui-color-bg-200: #eaf1f1;
+        --wui-color-bg-225: #e5eded;
+        --wui-color-bg-250: #e1e9e9;
+        --wui-color-bg-275: #dce7e7;
+        --wui-color-bg-300: #d8e3e3;
+        --wui-color-bg-325: #f3f3f3;
+        --wui-color-bg-350: #202020;
+
+        --wui-color-success-base-100: #26b562;
+        --wui-color-success-base-125: #30a46b;
+
+        --wui-color-warning-base-100: #f3a13f;
+
+        --wui-color-error-base-100: #f05142;
+        --wui-color-error-base-125: #df4a34;
+
+        --wui-color-blue-base-100: rgba(102, 125, 255, 1);
+        --wui-color-blue-base-90: rgba(102, 125, 255, 0.9);
+
+        --wui-color-success-glass-001: rgba(38, 181, 98, 0.01);
+        --wui-color-success-glass-002: rgba(38, 181, 98, 0.02);
+        --wui-color-success-glass-005: rgba(38, 181, 98, 0.05);
+        --wui-color-success-glass-010: rgba(38, 181, 98, 0.1);
+        --wui-color-success-glass-015: rgba(38, 181, 98, 0.15);
+        --wui-color-success-glass-020: rgba(38, 181, 98, 0.2);
+        --wui-color-success-glass-025: rgba(38, 181, 98, 0.25);
+        --wui-color-success-glass-030: rgba(38, 181, 98, 0.3);
+        --wui-color-success-glass-060: rgba(38, 181, 98, 0.6);
+        --wui-color-success-glass-080: rgba(38, 181, 98, 0.8);
+
+        --wui-color-success-glass-reown-020: rgba(48, 164, 107, 0.2);
+
+        --wui-color-warning-glass-reown-020: rgba(243, 161, 63, 0.2);
+
+        --wui-color-error-glass-001: rgba(240, 81, 66, 0.01);
+        --wui-color-error-glass-002: rgba(240, 81, 66, 0.02);
+        --wui-color-error-glass-005: rgba(240, 81, 66, 0.05);
+        --wui-color-error-glass-010: rgba(240, 81, 66, 0.1);
+        --wui-color-error-glass-015: rgba(240, 81, 66, 0.15);
+        --wui-color-error-glass-020: rgba(240, 81, 66, 0.2);
+        --wui-color-error-glass-025: rgba(240, 81, 66, 0.25);
+        --wui-color-error-glass-030: rgba(240, 81, 66, 0.3);
+        --wui-color-error-glass-060: rgba(240, 81, 66, 0.6);
+        --wui-color-error-glass-080: rgba(240, 81, 66, 0.8);
+
+        --wui-color-error-glass-reown-020: rgba(223, 74, 52, 0.2);
+
+        --wui-icon-box-bg-error-base-100: #f4dfdd;
+        --wui-icon-box-bg-blue-base-100: #d9ecfb;
+        --wui-icon-box-bg-success-base-100: #daf0e4;
+        --wui-icon-box-bg-inverse-base-100: #dcecfc;
+
+        --wui-all-wallets-bg-100: #e8f1fa;
+
+        --wui-avatar-border-base: #f3f4f4;
+
+        --wui-thumbnail-border-base: #eaefef;
+
+        --wui-wallet-button-bg-base: var(--wui-color-bg-125);
+
+        --wui-color-gray-glass-001: rgba(0, 0, 0, 0.01);
+        --wui-color-gray-glass-002: rgba(0, 0, 0, 0.02);
+        --wui-color-gray-glass-005: rgba(0, 0, 0, 0.05);
+        --wui-color-gray-glass-010: rgba(0, 0, 0, 0.1);
+        --wui-color-gray-glass-015: rgba(0, 0, 0, 0.15);
+        --wui-color-gray-glass-020: rgba(0, 0, 0, 0.2);
+        --wui-color-gray-glass-025: rgba(0, 0, 0, 0.25);
+        --wui-color-gray-glass-030: rgba(0, 0, 0, 0.3);
+        --wui-color-gray-glass-060: rgba(0, 0, 0, 0.6);
+        --wui-color-gray-glass-080: rgba(0, 0, 0, 0.8);
+        --wui-color-gray-glass-090: rgba(0, 0, 0, 0.9);
+
+        --wui-color-dark-glass-100: rgba(233, 233, 233, 1);
+
+        --w3m-card-embedded-shadow-color: rgb(224 225 233 / 25%);
+      }
+    </style><style>
+      :root {
+        --w3m-color-mix: #fff;
+        --w3m-accent: hsla(230, 100%, 67%, 1);
+        --w3m-default: #fff;
+
+        --wui-color-modal-bg-base: #121313;
+        --wui-color-accent-base-100: var(--w3m-accent);
+
+        --wui-color-blueberry-100: hsla(230, 100%, 67%, 1);
+        --wui-color-blueberry-090: hsla(231, 76%, 61%, 1);
+        --wui-color-blueberry-080: hsla(230, 59%, 55%, 1);
+        --wui-color-blueberry-050: hsla(231, 100%, 70%, 0.1);
+
+        --wui-color-fg-100: #e4e7e7;
+        --wui-color-fg-125: #d0d5d5;
+        --wui-color-fg-150: #a8b1b1;
+        --wui-color-fg-175: #a8b0b0;
+        --wui-color-fg-200: #949e9e;
+        --wui-color-fg-225: #868f8f;
+        --wui-color-fg-250: #788080;
+        --wui-color-fg-275: #788181;
+        --wui-color-fg-300: #6e7777;
+        --wui-color-fg-325: #9a9a9a;
+        --wui-color-fg-350: #363636;
+
+        --wui-color-bg-100: #141414;
+        --wui-color-bg-125: #191a1a;
+        --wui-color-bg-150: #1e1f1f;
+        --wui-color-bg-175: #222525;
+        --wui-color-bg-200: #272a2a;
+        --wui-color-bg-225: #2c3030;
+        --wui-color-bg-250: #313535;
+        --wui-color-bg-275: #363b3b;
+        --wui-color-bg-300: #3b4040;
+        --wui-color-bg-325: #252525;
+        --wui-color-bg-350: #ffffff;
+
+        --wui-color-success-base-100: #26d962;
+        --wui-color-success-base-125: #30a46b;
+
+        --wui-color-warning-base-100: #f3a13f;
+
+        --wui-color-error-base-100: #f25a67;
+        --wui-color-error-base-125: #df4a34;
+
+        --wui-color-blue-base-100: rgba(102, 125, 255, 1);
+        --wui-color-blue-base-90: rgba(102, 125, 255, 0.9);
+
+        --wui-color-success-glass-001: rgba(38, 217, 98, 0.01);
+        --wui-color-success-glass-002: rgba(38, 217, 98, 0.02);
+        --wui-color-success-glass-005: rgba(38, 217, 98, 0.05);
+        --wui-color-success-glass-010: rgba(38, 217, 98, 0.1);
+        --wui-color-success-glass-015: rgba(38, 217, 98, 0.15);
+        --wui-color-success-glass-020: rgba(38, 217, 98, 0.2);
+        --wui-color-success-glass-025: rgba(38, 217, 98, 0.25);
+        --wui-color-success-glass-030: rgba(38, 217, 98, 0.3);
+        --wui-color-success-glass-060: rgba(38, 217, 98, 0.6);
+        --wui-color-success-glass-080: rgba(38, 217, 98, 0.8);
+
+        --wui-color-success-glass-reown-020: rgba(48, 164, 107, 0.2);
+
+        --wui-color-warning-glass-reown-020: rgba(243, 161, 63, 0.2);
+
+        --wui-color-error-glass-001: rgba(242, 90, 103, 0.01);
+        --wui-color-error-glass-002: rgba(242, 90, 103, 0.02);
+        --wui-color-error-glass-005: rgba(242, 90, 103, 0.05);
+        --wui-color-error-glass-010: rgba(242, 90, 103, 0.1);
+        --wui-color-error-glass-015: rgba(242, 90, 103, 0.15);
+        --wui-color-error-glass-020: rgba(242, 90, 103, 0.2);
+        --wui-color-error-glass-025: rgba(242, 90, 103, 0.25);
+        --wui-color-error-glass-030: rgba(242, 90, 103, 0.3);
+        --wui-color-error-glass-060: rgba(242, 90, 103, 0.6);
+        --wui-color-error-glass-080: rgba(242, 90, 103, 0.8);
+
+        --wui-color-error-glass-reown-020: rgba(223, 74, 52, 0.2);
+
+        --wui-color-gray-glass-001: rgba(255, 255, 255, 0.01);
+        --wui-color-gray-glass-002: rgba(255, 255, 255, 0.02);
+        --wui-color-gray-glass-005: rgba(255, 255, 255, 0.05);
+        --wui-color-gray-glass-010: rgba(255, 255, 255, 0.1);
+        --wui-color-gray-glass-015: rgba(255, 255, 255, 0.15);
+        --wui-color-gray-glass-020: rgba(255, 255, 255, 0.2);
+        --wui-color-gray-glass-025: rgba(255, 255, 255, 0.25);
+        --wui-color-gray-glass-030: rgba(255, 255, 255, 0.3);
+        --wui-color-gray-glass-060: rgba(255, 255, 255, 0.6);
+        --wui-color-gray-glass-080: rgba(255, 255, 255, 0.8);
+        --wui-color-gray-glass-090: rgba(255, 255, 255, 0.9);
+
+        --wui-color-dark-glass-100: rgba(42, 42, 42, 1);
+
+        --wui-icon-box-bg-error-base-100: #3c2426;
+        --wui-icon-box-bg-blue-base-100: #20303f;
+        --wui-icon-box-bg-success-base-100: #1f3a28;
+        --wui-icon-box-bg-inverse-base-100: #243240;
+
+        --wui-all-wallets-bg-100: #222b35;
+
+        --wui-avatar-border-base: #252525;
+
+        --wui-thumbnail-border-base: #252525;
+
+        --wui-wallet-button-bg-base: var(--wui-color-bg-125);
+
+        --w3m-card-embedded-shadow-color: rgb(17 17 18 / 25%);
+      }
+    </style><link rel="stylesheet" href="Tokens-ofNW5pTE.css"><link rel="stylesheet" href="Tag-TPb5ACgs.css"><link rel="stylesheet" href="HighlightCard-8MU5JrNt.css"><link rel="stylesheet" href="TooltippedReserveList-2OCV3hkn.css"><link rel="stylesheet" href="getWeightedAvgFarmAPYForVault-Clf0fzUf.css"><link rel="stylesheet" href="Search-Zjh0lUnp.css"><link rel="stylesheet" href="Dropdown-BsJ44rSJ.css"><link rel="stylesheet" href="PositionStats--G760Tz3.css"><link rel="stylesheet" href="AssetsFilterDropdown-jft0H7Mc.css"><link rel="stylesheet" href="MobileList-CZwr7tpM.css"><link rel="stylesheet" href="Table-BCOpVnZ6.css"><link rel="stylesheet" href="ReserveRewardsTokens-at8Eq_Is.css"><link rel="stylesheet" href="TextWithLightning-VE3uZfcr.css"><link rel="stylesheet" href="TooltipWrapper-cCSOScs3.css"><link rel="stylesheet" href="DropdownTrigger-CiXRYCqv.css"><link rel="stylesheet" href="DropdownItem-BfsZINew.css"><link rel="stylesheet" href="IntervalSelector-C1PencSH.css"><link rel="stylesheet" href="PriceCurrencySelector-DSa0iGP-.css"><link rel="stylesheet" href="index-BVfNuoM1.css"><link rel="stylesheet" href="Card-DSKkQTV0.css"><link rel="stylesheet" href="StatCard-Bf3u0FRx.css"><link rel="stylesheet" href="Breadcrumbs-DILXJnku.css"><link rel="stylesheet" href="Earn-BpO-M9XO.css"><style id="react-tooltip-core-styles" type="text/css">:root{--rt-color-white:#fff;--rt-color-dark:#222;--rt-color-success:#8dc572;--rt-color-error:#be6464;--rt-color-warning:#f0ad4e;--rt-color-info:#337ab7;--rt-opacity:0.9;--rt-transition-show-delay:0.15s;--rt-transition-closing-delay:0.15s}.core-styles-module_tooltip__3vRRp{position:absolute;top:0;left:0;pointer-events:none;opacity:0;will-change:opacity}.core-styles-module_fixed__pcSol{position:fixed}.core-styles-module_arrow__cvMwQ{position:absolute;background:inherit}.core-styles-module_noArrow__xock6{display:none}.core-styles-module_clickable__ZuTTB{pointer-events:auto}.core-styles-module_show__Nt9eE{opacity:var(--rt-opacity);transition:opacity var(--rt-transition-show-delay)ease-out}.core-styles-module_closing__sGnxF{opacity:0;transition:opacity var(--rt-transition-closing-delay)ease-in}</style><script src="vue-3.3.4.min.js"></script>
+</head>
+
+<body>
+  <noscript>Kamino is a Solana DeFi protocol that unifies Lending, Liquidity, and Leverage into a single, secure DeFi
+    product suite.
+
+    You can use Kamino to borrow and lend crypto assets; leverage your SOL staking yield, provide leveraged liquidity to
+    DEXs, and earn automated market making yields. Deploy any Solana assets for yield, including SOL, USDC, USDT, JUP,
+    JLP and more.
+
+    Kamino's product suite is packaged into an industry-leading UX that offers transparent analytics, detailed
+    performance data, and extensive position info.</noscript>
+  <div id="root"><div class="_overlay_1psh6_1" aria-hidden="true"></div><div class="_drawer_1psh6_18 __hidden_1psh6_35 __position-left_1psh6_35" tabindex="-1"><div class="_root_62mpq_1"><div class="_content_62mpq_6"><div class="_header_62mpq_20"><a aria-current="page" class="active" href="https://app.kamino.finance/"><img class="_root_vrpv0_1" src="logo-B_gWJ5od.svg" alt="Kamino" data-sentry-component="Logo" data-sentry-source-file="Logo.tsx"></a></div><nav class="_nav_62mpq_28"><div class="_navItem_62mpq_51"><a class="_menuItem_15xuz_39 __isMobile_15xuz_119 __isHighlighted_15xuz_48 __isV3_15xuz_48" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/swap"><div><img src="73c96529d7bf93b181d1ad6737bc2da859ccfb2a.svg" height="12" width="12" alt="Highlighted Icon" class="_lightningIcon_15xuz_224"></div><span class="_root_1w0sk_39 _labelHiglightText_15xuz_218 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Swap</span></a></div><div class="_navItem_62mpq_51"><a aria-current="page" class="_menuItem_15xuz_39 __isMobile_15xuz_119 __isV3_15xuz_48 _isActive_15xuz_83" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/"><div class="_betaBadge_15xuz_156"><div class="_root_1g5l1_1 __size-small_1g5l1_31 __variant-blue_1g5l1_63" data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><div class="_inner_1g5l1_7"><div class="_label_1g5l1_12 ">New</div></div></div></div><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Earn</span></a></div><div class="_navItem_62mpq_51"><a class="_menuItem_15xuz_39 __isMobile_15xuz_119 __isV3_15xuz_48" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/lending"><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Markets</span></a></div><div class="_navItem_62mpq_51"><a class="_menuItem_15xuz_39 __isMobile_15xuz_119 __isV3_15xuz_48" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/liquidity"><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Liquidity</span></a></div><div class="_navItem_62mpq_51"><a class="_menuItem_15xuz_39 __isMobile_15xuz_119 __isV3_15xuz_48" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/leverage"><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Leverage</span></a></div><div class="_navItem_62mpq_51"><a class="_menuItem_15xuz_39 __isMobile_15xuz_119 __isV3_15xuz_48" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/my-portfolio"><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Portfolio</span></a></div><div class="_navItem_62mpq_51"><a class="_menuItem_15xuz_39 __isMobile_15xuz_119 __isV3_15xuz_48" href="#"><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">More</span><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" width="16" height="16" data-sentry-element="svg" data-sentry-source-file="ChevronDown.tsx" data-sentry-component="SvgChevronDown"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7" data-sentry-element="path" data-sentry-source-file="ChevronDown.tsx"></path></svg></a></div></nav><div class="_root_1ok6b_1 __variant-horizontal_1ok6b_4" data-sentry-component="Divider" data-sentry-source-file="Divider.tsx"></div><div class="_footer_62mpq_34"><div class="_block_62mpq_40"><a href="https://discord.com/invite/kaminofinance" target="_blank" rel="noreferrer"><img src="6d799fbde3f360814940eb2383eae9b42b0c6418.svg" class="_icon_62mpq_47" alt="discord"></a><a href="https://twitter.com/KaminoFinance" target="_blank" rel="noreferrer"><img src="548841a6dbc0d86e27b20a9376e57be0c04720ab.svg" class="_icon_62mpq_47" alt="twitter"></a></div></div></div><div class="_closeIcon_62mpq_54"><button type="button" class="_root_1a5h4_1 _root_dfltq_1 __size-large_dfltq_17 __shape-circle_dfltq_20 __variant-secondary_1a5h4_36"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" data-sentry-element="svg" data-sentry-component="SvgClose" data-sentry-source-file="Close.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 18 6 6m12 0L6 18" data-sentry-element="path" data-sentry-source-file="Close.tsx"></path></svg></button></div></div></div><div class="_overlay_1psh6_1" aria-hidden="true"></div><div class="_drawer_1psh6_18 __hidden_1psh6_35 __position-right_1psh6_38" tabindex="-1"><div class="_root_w0vxd_1"><div class="_closeIconWrapper_w0vxd_26"><button type="button" class="_root_1a5h4_1 _root_dfltq_1 __size-large_dfltq_17 __variant-ghost_1a5h4_53"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="" data-sentry-element="svg" data-sentry-component="SvgChevronRightDouble" data-sentry-source-file="ChevronRightDouble.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m13 8 4 4-4 4M7 8l4 4-4 4" data-sentry-element="path" data-sentry-source-file="ChevronRightDouble.tsx"></path></svg></button></div><div class="_content_w0vxd_13"></div><div class="_closeIconMobile_w0vxd_63"><button type="button" class="_root_1a5h4_1 _root_dfltq_1 __size-large_dfltq_17 __shape-circle_dfltq_20 __variant-secondary_1a5h4_36"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" data-sentry-element="svg" data-sentry-component="SvgClose" data-sentry-source-file="Close.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 18 6 6m12 0L6 18" data-sentry-element="path" data-sentry-source-file="Close.tsx"></path></svg></button></div></div></div><div class="_root_1kgcn_39" data-sentry-component="AppLayout" data-sentry-source-file="AppLayout.tsx"><div class="_root_1twaq_1" data-sentry-component="HeaderBlurCircles" data-sentry-source-file="HeaderBlurCircles.tsx"><div class="_leftTopCircle_1twaq_7"></div><div class="_rightTopCircle_1twaq_41"></div></div><header class="_header_1kgcn_58"><div class="_root_1gbk4_1" data-sentry-component="Banner" data-sentry-source-file="Banner.tsx"><div class="_container_1gbk4_5"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="_icon_1gbk4_22" data-sentry-element="RestrictAccessIcon" data-sentry-source-file="Banner.tsx"><path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="#FFA318" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12 11V16" stroke="#FFA318" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M11.9492 8H12.0492V8.1H11.9492V8Z" stroke="#FFA318" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><p class="_root_1w0sk_39 _bannerText_1f6lf_1 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey-light_1w0sk_546" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Please note that you are entering the website of Kamino Finance. Kamino is not authorised in the European Union to provide investment services. By using this website, you agree to waive the protection afforded under European Union rules.</p><a class="_root_cldok_1 _readMoreButton_1f6lf_6" data-sentry-component="Link" data-sentry-source-file="Link.tsx"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Read more</p></a><button type="button" class="_root_1a5h4_1 _root_dfltq_1 __size-medium_dfltq_14 __variant-ghost_1a5h4_53" data-sentry-element="IconButton" data-sentry-source-file="Banner.tsx"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="_icon_1gbk4_22 __color-grey-deep_1rmuj_96" width="24" height="24" data-sentry-element="svg" data-sentry-component="SvgClose" data-sentry-source-file="Close.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 18 6 6m12 0L6 18" data-sentry-element="path" data-sentry-source-file="Close.tsx"></path></svg></button></div></div><div class="_root_xfcc6_1"><div class="_navLink_xfcc6_22"><a aria-current="page" class="active" href="https://app.kamino.finance/"><img class="_root_vrpv0_1" src="logo-B_gWJ5od.svg" alt="Kamino" data-sentry-component="Logo" data-sentry-source-file="Logo.tsx"></a></div><div class="_menuWrapper_xfcc6_25"><nav class="_root_1vyeh_1 _gapS_1vyeh_6" data-sentry-component="Menu" data-sentry-source-file="Menu.tsx"><a class="_menuItem_15xuz_39 __isHighlighted_15xuz_48 __isV3_15xuz_48" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/swap"><div><img src="73c96529d7bf93b181d1ad6737bc2da859ccfb2a.svg" height="12" width="12" alt="Highlighted Icon" class="_lightningIcon_15xuz_224"></div><span class="_root_1w0sk_39 _labelHiglightText_15xuz_218 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Swap</span></a><a aria-current="page" class="_menuItem_15xuz_39 __isV3_15xuz_48 _isActive_15xuz_83" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/"><div class="_betaBadge_15xuz_156"><div class="_root_1g5l1_1 __size-small_1g5l1_31 __variant-blue_1g5l1_63" data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><div class="_inner_1g5l1_7"><div class="_label_1g5l1_12 ">New</div></div></div></div><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Earn</span></a><a class="_menuItem_15xuz_39 __isV3_15xuz_48" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/lending"><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Markets</span></a><a class="_menuItem_15xuz_39 __isV3_15xuz_48" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/liquidity"><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Liquidity</span></a><a class="_menuItem_15xuz_39 __isV3_15xuz_48" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/leverage"><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Leverage</span></a><a class="_menuItem_15xuz_39 __isV3_15xuz_48" data-sentry-element="NavLink" data-sentry-component="InternalLinkMenuItem" data-sentry-source-file="MenuItem.tsx" href="https://app.kamino.finance/my-portfolio"><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Portfolio</span></a><a class="_menuItem_15xuz_39 __isV3_15xuz_48" href="#"><span class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __desktopFs-14_1w0sk_312 __desktopLh-18_1w0sk_354" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">More</span><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" width="16" height="16" data-sentry-element="svg" data-sentry-source-file="ChevronDown.tsx" data-sentry-component="SvgChevronDown"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7" data-sentry-element="path" data-sentry-source-file="ChevronDown.tsx"></path></svg></a></nav></div><div class="_controls_xfcc6_15"><button type="button" class="_root_1a5h4_1 _root_10c50_1 _btn_1iptv_39 __size-large_10c50_24 __v3Button_10c50_11" data-sentry-element="Button" data-sentry-component="AnimatedButton" data-sentry-source-file="AnimatedButton.tsx"><div class="_contentWrapper_10c50_44"><div data-sentry-element="CSSTransition" data-sentry-source-file="AnimatedButton.tsx" class=""><div><div class="_children_1iptv_50"><img class="_icon_1iptv_81" src="9fbd0d185162d794ba6e9135e57202fa0a3c04ca.svg" alt="ReferralRank?"><p class="_root_1w0sk_39 _text_1iptv_73 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">-</p></div></div></div></div></button><div class="dialect" data-theme="dark"><div class="dt-relative dt-text-[--dt-text-primary]"><button type="button" class="_root_1a5h4_1 _root_dfltq_1 _iconButton_1u4qs_20 __size-large_dfltq_17 __variant-secondary_1a5h4_36"><svg fill="none" xmlns="http://www.w3.org/2000/svg" class="" data-sentry-element="svg" data-sentry-component="SvgBell" data-sentry-source-file="Bell.tsx"><g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="g" data-sentry-source-file="Bell.tsx"><path d="M15 17H9v1a3 3 0 1 0 6 0v-1ZM5 17h14a1 1 0 0 0 1-1v-.586a1 1 0 0 0-.293-.707l-.51-.51a.67.67 0 0 1-.197-.475V10a7 7 0 1 0-14 0v3.722a.67.67 0 0 1-.196.474l-.511.511a1 1 0 0 0-.293.707V16a1 1 0 0 0 1 1Z" data-sentry-element="path" data-sentry-source-file="Bell.tsx"></path></g></svg></button></div></div><button type="button" class="_root_1a5h4_1 _root_10c50_1 _button_1herm_1 __size-large_10c50_24 __v3Button_10c50_11 __variant-secondary_1a5h4_36" data-sentry-element="Button" data-sentry-source-file="ConnectButton.tsx"><div class="_contentWrapper_10c50_44">Connect Wallet</div></button></div></div><div class="_root_f4ahr_1" data-sentry-component="SwapBanner" data-sentry-source-file="SwapBanner.tsx"><div class="_center_f4ahr_20"><div class="_content_f4ahr_27"><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-20_yu20q_82 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Swap with no fees!</p><a data-sentry-element="Link" data-sentry-source-file="Link.tsx" class="_root_cldok_1 _link_f4ahr_46" data-sentry-component="Link"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Explore Kamino Swap</p><svg width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg" class="_icon_f4ahr_50" data-sentry-element="svg" data-sentry-component="SvgArrowRight" data-sentry-source-file="ArrowRight.tsx"><g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="g" data-sentry-source-file="ArrowRight.tsx"><path d="M2 8h12M10.666 4.666l3.333 3.333-3.333 3.334" data-sentry-element="path" data-sentry-source-file="ArrowRight.tsx"></path></g></svg></a></div></div><div class="_right_f4ahr_31"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="" width="16" height="16" data-sentry-element="svg" data-sentry-source-file="Close.tsx" data-sentry-component="SvgClose"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 18 6 6m12 0L6 18" data-sentry-element="path" data-sentry-source-file="Close.tsx"></path></svg></div></div></header><div class="_content_1kgcn_1 _v3Content_1kgcn_22" id="BACKGROUND_OVERRIDE"><div data-sentry-component="Lending" data-sentry-source-file="index.tsx"><div class="_root_1ukbf_1" data-sentry-component="HeaderPageTabs" data-sentry-source-file="HeaderPageTabs.tsx"><div class="_topPart_1ukbf_29"><div class="_tabsContainer_1ukbf_51"><div class="_tab_1ukbf_51 __isActive_1ukbf_84"><p class="_root_1w0sk_39 _tabText_1ukbf_78 __fs-28_1w0sk_136 __lh-32_1w0sk_100 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-white_1w0sk_525 __tabletFs-32_1w0sk_259 __tabletLh-36_1w0sk_301" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Lend</p></div><div class="_tab_1ukbf_51"><p class="_root_1w0sk_39 _tabText_1ukbf_78 __fs-28_1w0sk_136 __lh-32_1w0sk_100 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey-deep_1w0sk_543 __tabletFs-32_1w0sk_259 __tabletLh-36_1w0sk_301" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Multiply</p></div></div><div class="_depositsContainer_1ukbf_56"><div class="_root_15zln_1" data-sentry-component="TotalDepositsContainer" data-sentry-source-file="TotalDepositsContainer.tsx"><svg width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg" class="" data-sentry-element="svg" data-sentry-source-file="Download01.tsx" data-sentry-component="SvgDownload01"><path d="M14.5 10v.8c0 1.12 0 1.68-.218 2.108a2 2 0 0 1-.874.874C12.98 14 12.42 14 11.3 14H5.7c-1.12 0-1.68 0-2.108-.218a2 2 0 0 1-.874-.874C2.5 12.48 2.5 11.92 2.5 10.8V10m9.333-3.333L8.5 10m0 0L5.167 6.667M8.5 10V2" stroke="#98B0C1" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="path" data-sentry-source-file="Download01.tsx"></path></svg><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-18_yu20q_79 __weight-regular_yu20q_49 __textAlign-left_yu20q_493 __color-grey_yu20q_466" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Deposits</p><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-20_yu20q_82 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$51,565,528</p></div></div></div><p class="_root_1w0sk_39 _description_1ukbf_35 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-regular_1w0sk_49 __textAlign-left_1w0sk_558 __color-grey_1w0sk_531" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Earn automated yield from curated lending vaults. <span class="_howItWorks_1ukbf_93">How it Works<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="_howItWorksIcon_1ukbf_101 __color-blue_1rmuj_63" width="16" height="16" data-sentry-element="svg" data-sentry-component="SvgInfo" data-sentry-source-file="Info.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-10v5" data-sentry-element="path" data-sentry-source-file="Info.tsx"></path><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.95 8h.1v.1h-.1V8Z" data-sentry-element="path" data-sentry-source-file="Info.tsx"></path></svg></span></p></div><div class="_root_154z6_1"><div><div class="_root_lbfoy_1" data-sentry-component="FeaturedVaults" data-sentry-source-file="FeaturedVaults.tsx"><div class="_highlightCards_lbfoy_7"><div class="_highlightCard_lbfoy_7"><div class="_root_186b4_1" data-sentry-component="HighlightCard" data-sentry-source-file="HighlightCard.tsx"><div class="_topPart_186b4_22"><div class="_topLeftPart_186b4_28"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v_czxx9_98" style="width: 26px; height: 26px;"></div></div></div><p class="_root_yu20q_39 _vaultName_186b4_33 __fs-24_yu20q_133 __lh-28_yu20q_94 __weight-medium_yu20q_46 __textAlign-left_yu20q_493 __color-grey-light_yu20q_481" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">USDC Prime</p></div><div class="_topRightPart_186b4_36"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><p class="_root_yu20q_39 __fs-12_yu20q_115 __lh-14_yu20q_73 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$17.43M TVL</p></div><span class="_child_17fcq_15" data-tooltip-id="id-6zwkx9y"><div class="_root_13var_1 _imageOnly_13var_15" data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><img src="steakhouse.svg" alt="Steakhouse" width="12" height="12"></div></span></div></div><div class="_bottomPart_186b4_46"><div class="_apyContainer_186b4_52"><p class="_root_yu20q_39 __fs-32_yu20q_145 __lh-32_yu20q_100 __weight-medium_yu20q_46 __textAlign-left_yu20q_493 __gradient-blueGradient_yu20q_511" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">5.22%</p><p class="_root_yu20q_39 _apyLabel_186b4_56 __fs-12_yu20q_115 __lh-12_yu20q_70 __weight-medium_yu20q_46 __textAlign-left_yu20q_493 __color-blue_yu20q_445" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">APY</p></div><div class="_arrowContainer_186b4_19"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="__color-blue_1rmuj_63" width="24" height="24" data-sentry-element="svg" data-sentry-source-file="ArrowRight24.tsx" data-sentry-component="SvgArrowRight24"><path d="M5 12h14m0 0-7-7m7 7-7 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" data-sentry-element="path" data-sentry-source-file="ArrowRight24.tsx"></path></svg></div></div></div></div><div class="_highlightCard_lbfoy_7"><div class="_root_186b4_1" data-sentry-component="HighlightCard" data-sentry-source-file="HighlightCard.tsx"><div class="_topPart_186b4_22"><div class="_topLeftPart_186b4_28"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357" style="width: 26px; height: 26px; background-image: url(&quot;GDN_USDG_Token_200x200.png&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div></div><p class="_root_yu20q_39 _vaultName_186b4_33 __fs-24_yu20q_133 __lh-28_yu20q_94 __weight-medium_yu20q_46 __textAlign-left_yu20q_493 __color-grey-light_yu20q_481" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Steakhouse USDG</p></div><div class="_topRightPart_186b4_36"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><p class="_root_yu20q_39 __fs-12_yu20q_115 __lh-14_yu20q_73 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$4.43M TVL</p></div><span class="_child_17fcq_15" data-tooltip-id="id-s2x4bza"><div class="_root_13var_1 _imageOnly_13var_15" data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><img src="steakhouse.svg" alt="Steakhouse" width="12" height="12"></div></span></div></div><div class="_bottomPart_186b4_46"><div class="_apyContainer_186b4_52"><p class="_root_yu20q_39 __fs-32_yu20q_145 __lh-32_yu20q_100 __weight-medium_yu20q_46 __textAlign-left_yu20q_493 __gradient-blueGradient_yu20q_511" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">7.43%</p><p class="_root_yu20q_39 _apyLabel_186b4_56 __fs-12_yu20q_115 __lh-12_yu20q_70 __weight-medium_yu20q_46 __textAlign-left_yu20q_493 __color-blue_yu20q_445" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">APY</p></div><div class="_arrowContainer_186b4_19"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="__color-blue_1rmuj_63" width="24" height="24" data-sentry-element="svg" data-sentry-source-file="ArrowRight24.tsx" data-sentry-component="SvgArrowRight24"><path d="M5 12h14m0 0-7-7m7 7-7 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" data-sentry-element="path" data-sentry-source-file="ArrowRight24.tsx"></path></svg></div></div></div></div><div class="_highlightCard_lbfoy_7"><div class="_root_186b4_1" data-sentry-component="HighlightCard" data-sentry-source-file="HighlightCard.tsx"><div class="_topPart_186b4_22"><div class="_topLeftPart_186b4_28"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-So11111111111111111111111111111111111111112_czxx9_44" style="width: 26px; height: 26px;"></div></div></div><p class="_root_yu20q_39 _vaultName_186b4_33 __fs-24_yu20q_133 __lh-28_yu20q_94 __weight-medium_yu20q_46 __textAlign-left_yu20q_493 __color-grey-light_yu20q_481" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Allez SOL</p></div><div class="_topRightPart_186b4_36"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><p class="_root_yu20q_39 __fs-12_yu20q_115 __lh-14_yu20q_73 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$9.65M TVL</p></div><span class="_child_17fcq_15" data-tooltip-id="id-39dxd3b"><div class="_root_13var_1 _imageOnly_13var_15" data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><img src="allezlabs.svg" alt="Allez Labs" width="12" height="12"></div></span></div></div><div class="_bottomPart_186b4_46"><div class="_apyContainer_186b4_52"><p class="_root_yu20q_39 __fs-32_yu20q_145 __lh-32_yu20q_100 __weight-medium_yu20q_46 __textAlign-left_yu20q_493 __gradient-blueGradient_yu20q_511" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">10.57%</p><p class="_root_yu20q_39 _apyLabel_186b4_56 __fs-12_yu20q_115 __lh-12_yu20q_70 __weight-medium_yu20q_46 __textAlign-left_yu20q_493 __color-blue_yu20q_445" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">APY</p></div><div class="_arrowContainer_186b4_19"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="__color-blue_1rmuj_63" width="24" height="24" data-sentry-element="svg" data-sentry-source-file="ArrowRight24.tsx" data-sentry-component="SvgArrowRight24"><path d="M5 12h14m0 0-7-7m7 7-7 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" data-sentry-element="path" data-sentry-source-file="ArrowRight24.tsx"></path></svg></div></div></div></div></div></div></div><div class="_root_1i3mb_2" data-sentry-component="VaultsTableContainer" data-sentry-source-file="VaultsTableContainer.tsx"><div class="_root_118dx_1" data-sentry-component="Header" data-sentry-source-file="Header.tsx"><div class="_filtersMobile_118dx_23"><div class="_root_1hdb7_1" data-sentry-component="FilterItemWithIcon" data-sentry-source-file="FilterItem.tsx"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v_czxx9_98" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 1;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;GDN_USDG_Token_200x200.png&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 2;"><div class="_root_czxx9_357 _icon-So11111111111111111111111111111111111111112_czxx9_44" style="width: 20px; height: 20px;"></div></div><div class="_showMore_1sjn5_8" style="margin-left: -8px; z-index: 3; width: 20px; height: 20px;"><p class="_root_yu20q_39 __fs-10_yu20q_112 __lh-10_yu20q_67 __weight-bold_yu20q_43 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">+1</p></div></div><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-20_yu20q_82 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">All Vaults</p><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="" width="16" height="16" data-sentry-element="svg" data-sentry-component="SvgChevronDown" data-sentry-source-file="ChevronDown.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7" data-sentry-element="path" data-sentry-source-file="ChevronDown.tsx"></path></svg></div></div><div class="_root_12sfo_1" data-sentry-component="DesktopFilter" data-sentry-source-file="DesktopFilter.tsx"><div class="_root_1hdb7_1 _active_1hdb7_19" data-sentry-component="FilterItemWithIcon" data-sentry-source-file="FilterItem.tsx"><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-20_yu20q_82 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">All Vaults</p></div><div class="_root_1hdb7_1" data-sentry-component="FilterItemWithIcon" data-sentry-source-file="FilterItem.tsx"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v_czxx9_98" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 1;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;GDN_USDG_Token_200x200.png&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 2;"><div class="_root_czxx9_357 _icon-Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB_czxx9_104" style="width: 20px; height: 20px;"></div></div></div><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-20_yu20q_82 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Stables</p></div><div class="_root_1hdb7_1" data-sentry-component="FilterItemWithIcon" data-sentry-source-file="FilterItem.tsx"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-So11111111111111111111111111111111111111112_czxx9_44" style="width: 20px; height: 20px;"></div></div></div><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-20_yu20q_82 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">SOL</p></div></div><div class="_actions_118dx_31"><div class="_root_a1aey_1 rootDiv" data-sentry-component="Search" data-sentry-source-file="Search.tsx"><div class="_searchInputContainer_a1aey_12 _searchInputContainer_118dx_37"><label class=""><div class="_container_27r13_4 _inputContainer_a1aey_27 __size-small_27r13_22"><input class="_input_27r13_31 __size-small_27r13_22" placeholder="Search Assets or Managers..." value=""><div class="_icon_27r13_25 _prefix_27r13_28"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="__color-grey_1rmuj_84" width="16" height="16" data-sentry-element="svg" data-sentry-component="SvgSearch" data-sentry-source-file="Search.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 17a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm5-2 6 6" data-sentry-element="path" data-sentry-source-file="Search.tsx"></path></svg></div></div></label></div></div></div></div><div class="_table_1i3mb_7"><div class="_rootContainer_fncca_1 _tabletRootContainer_osfrj_1" data-sentry-component="Table" data-sentry-source-file="Table.tsx"><div class="_root_fncca_1 _rootTable_osfrj_28"><table class="_table_fncca_86 __rowSize-large_fncca_221 __isHoverRow_fncca_200 __isHoverRowRounded_fncca_203 __horizontalPaddings-medium_fncca_94"><thead class=""><tr><th class="" colspan="1" style="position: relative; width: 450px; z-index: 0;"><div class="_headCell_fncca_123 __canSort_fncca_129"><span class="_root_1w0sk_39 _thText_fncca_141 __fs-12_1w0sk_112 __lh-18_1w0sk_79 __weight-bold_1w0sk_43 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Vault</span><div class="_sortIcon_fncca_233"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" data-sentry-element="svg" data-sentry-component="SvgChevronDown" data-sentry-source-file="ChevronDown.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7" data-sentry-element="path" data-sentry-source-file="ChevronDown.tsx"></path></svg></div></div></th><th class="" colspan="1" style="position: relative; width: 165px; z-index: 0;"><div class="_headCell_fncca_123 __canSort_fncca_129"><span class="_root_1w0sk_39 _thText_fncca_141 __fs-12_1w0sk_112 __lh-18_1w0sk_79 __weight-bold_1w0sk_43 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">APY</span><div class="_sortIcon_fncca_233"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" data-sentry-element="svg" data-sentry-component="SvgChevronDown" data-sentry-source-file="ChevronDown.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7" data-sentry-element="path" data-sentry-source-file="ChevronDown.tsx"></path></svg></div></div></th><th class="" colspan="1" style="position: relative; width: 165px; z-index: 0;"><div class="_headCell_fncca_123 __canSort_fncca_129"><span class="_root_1w0sk_39 _thText_fncca_141 __fs-12_1w0sk_112 __lh-18_1w0sk_79 __weight-bold_1w0sk_43 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Deposits</span><div class="_sortIcon_fncca_233"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" data-sentry-element="svg" data-sentry-component="SvgChevronDown" data-sentry-source-file="ChevronDown.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7" data-sentry-element="path" data-sentry-source-file="ChevronDown.tsx"></path></svg></div></div></th><th class="" colspan="1" style="position: relative; width: 165px; z-index: 0;"><div class="_headCell_fncca_123 __canSort_fncca_129"><span class="_root_1w0sk_39 _thText_fncca_141 __fs-12_1w0sk_112 __lh-18_1w0sk_79 __weight-bold_1w0sk_43 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Vault Profile</span><div class="_sortIcon_fncca_233"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" data-sentry-element="svg" data-sentry-component="SvgChevronDown" data-sentry-source-file="ChevronDown.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7" data-sentry-element="path" data-sentry-source-file="ChevronDown.tsx"></path></svg></div></div></th><th class="" colspan="1" style="position: relative; width: 165px; z-index: 0;"><div class="_headCell_fncca_123 __canSort_fncca_129"><span class="_root_1w0sk_39 _thText_fncca_141 __fs-12_1w0sk_112 __lh-18_1w0sk_79 __weight-bold_1w0sk_43 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Collateral</span><div class="_sortIcon_fncca_233"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" data-sentry-element="svg" data-sentry-component="SvgChevronDown" data-sentry-source-file="ChevronDown.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7" data-sentry-element="path" data-sentry-source-file="ChevronDown.tsx"></path></svg></div></div></th><th class="" colspan="1" style="position: relative; width: 20px; z-index: 0;"><div class="_headCell_fncca_123"><span class="_root_1w0sk_39 _thText_fncca_141 __fs-12_1w0sk_112 __lh-18_1w0sk_79 __weight-bold_1w0sk_43 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx"></span></div></th></tr></thead><tbody><tr class="__clickable_fncca_165 __underline_fncca_168"><td class="" style="width: 450px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_vaultNameCell_osfrj_38"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v_czxx9_98" style="width: 30px; height: 30px;"></div></div></div><div class="_rightPart_osfrj_44"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __tabletFs-16_1w0sk_235 __tabletLh-22_1w0sk_280" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">USDC Prime</p><div class="_vaultManager_osfrj_49"><img src="steakhouse.svg" alt="Risk Manager Logo" width="12" height="12"><p class="_root_1w0sk_39 __fs-12_1w0sk_112 __lh-16_1w0sk_76 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey_1w0sk_531" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Steakhouse</p></div></div></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_netAPYContainer_osfrj_88"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-green_1w0sk_516 __gradient-greenGradient_1w0sk_570" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">5.22%</p></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-nr3vczd"><div class="_suppliedCell_osfrj_54"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __underline_1w0sk_55 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$17.43M</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-rhcgc30"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 15" fill="none" class="" width="14" height="14" data-sentry-element="svg" data-sentry-component="SvgShieldTick15" data-sentry-source-file="ShieldTick15.tsx"><g opacity="0.8" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="g" data-sentry-source-file="ShieldTick15.tsx"><path d="m5.75 7.208 1.167 1.167L9.542 5.75m2.625 1.75c0 2.863-3.123 4.946-4.26 5.608-.129.076-.193.114-.285.133a.666.666 0 0 1-.244 0c-.091-.02-.156-.057-.285-.133-1.136-.662-4.26-2.745-4.26-5.608V4.71c0-.466 0-.7.077-.9.067-.177.177-.335.319-.46.16-.142.379-.224.816-.388L7.172 1.79c.122-.045.182-.068.245-.077a.584.584 0 0 1 .167 0c.062.01.123.032.244.077l3.128 1.173c.436.164.655.246.816.388.142.125.251.283.319.46.076.2.076.434.076.9V7.5Z" stroke="#fff" data-sentry-element="path" data-sentry-source-file="ShieldTick15.tsx"></path><path d="m5.75 7.208 1.167 1.167L9.542 5.75m2.625 1.75c0 2.863-3.123 4.946-4.26 5.608-.129.076-.193.114-.285.133a.666.666 0 0 1-.244 0c-.091-.02-.156-.057-.285-.133-1.136-.662-4.26-2.745-4.26-5.608V4.71c0-.466 0-.7.077-.9.067-.177.177-.335.319-.46.16-.142.379-.224.816-.388L7.172 1.79c.122-.045.182-.068.245-.077a.584.584 0 0 1 .167 0c.062.01.123.032.244.077l3.128 1.173c.436.164.655.246.816.388.142.125.251.283.319.46.076.2.076.434.076.9V7.5Z" stroke="url(#shield-tick-15_svg__a)" data-sentry-element="path" data-sentry-source-file="ShieldTick15.tsx"></path></g><defs data-sentry-element="defs" data-sentry-source-file="ShieldTick15.tsx"><linearGradient id="shield-tick-15_svg__a" x1="12.167" y1="1.702" x2="2.842" y2="1.427" gradientUnits="userSpaceOnUse" data-sentry-element="linearGradient" data-sentry-source-file="ShieldTick15.tsx"><stop stop-color="#30D69A" data-sentry-element="stop" data-sentry-source-file="ShieldTick15.tsx"></stop><stop offset="1" stop-color="#8FFFD6" data-sentry-element="stop" data-sentry-source-file="ShieldTick15.tsx"></stop></linearGradient></defs></svg><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-18_yu20q_79 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Conservative</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-opjlfbe"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo_czxx9_308" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 1;"><div class="_root_czxx9_357 _icon-Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB_czxx9_104" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 2;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;usds.png&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 3;"><div class="_root_czxx9_357 _icon-27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4_czxx9_351" style="width: 20px; height: 20px;"></div></div><div class="_showMore_1sjn5_8" style="margin-left: -8px; z-index: 4; width: 20px; height: 20px;"><p class="_root_yu20q_39 __fs-10_yu20q_112 __lh-10_yu20q_67 __weight-bold_yu20q_43 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">+19</p></div></div></span></div></td><td class="undefined" style="width: 20px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_depositActionCell_osfrj_57"><button type="button" class="_root_1a5h4_1 _root_10c50_1 _depositButton_osfrj_62 __size-medium_10c50_19 __fullWidth_10c50_34 __v3Button_10c50_11 __variant-secondary_1a5h4_36"><div class="_contentWrapper_10c50_44">Deposit</div></button><button type="button" class="_root_1a5h4_1 _root_dfltq_1 _depositIconButton_osfrj_71 __size-small_dfltq_11 __variant-secondary_1a5h4_36"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 25" class="" data-sentry-element="svg" data-sentry-component="SvgChevronRight" data-sentry-source-file="ChevronRight.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m10 8.5 4 4-4 4" data-sentry-element="path" data-sentry-source-file="ChevronRight.tsx"></path></svg></button></div></div></td></tr><tr class="__clickable_fncca_165 __underline_fncca_168"><td class="" style="width: 450px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_vaultNameCell_osfrj_38"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-So11111111111111111111111111111111111111112_czxx9_44" style="width: 30px; height: 30px;"></div></div></div><div class="_rightPart_osfrj_44"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __tabletFs-16_1w0sk_235 __tabletLh-22_1w0sk_280" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">MEV Capital SOL</p><div class="_vaultManager_osfrj_49"><img src="mevcapital.png" alt="Risk Manager Logo" width="12" height="12"><p class="_root_1w0sk_39 __fs-12_1w0sk_112 __lh-16_1w0sk_76 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey_1w0sk_531" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">MEV Capital</p></div></div></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_netAPYContainer_osfrj_88"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-green_1w0sk_516 __gradient-greenGradient_1w0sk_570" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">9.75%</p><span class="_child_17fcq_15" data-tooltip-id="id-yflrhf6"><div class="_textWithLightningContainer_osfrj_84"><div class="_root_19vt6_1" data-sentry-component="TextWithLightning" data-sentry-source-file="TextWithLightning.tsx"><span class=""><svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.89404 1L4.67201 8.53932C4.49018 8.86401 4.39927 9.02636 4.39845 9.16326C4.39773 9.28228 4.43437 9.39523 4.49787 9.4698C4.57091 9.55556 4.71448 9.55556 5.00162 9.55556H8.36169L7.82934 15L12.0514 7.46068C12.2332 7.13599 12.3241 6.97364 12.3249 6.83674C12.3256 6.71772 12.289 6.60477 12.2255 6.5302C12.1525 6.44444 12.0089 6.44444 11.7218 6.44444H8.36169L8.89404 1Z" fill="#FFA500"></path></svg></span></div></div></span></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-mblut5m"><div class="_suppliedCell_osfrj_54"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __underline_1w0sk_55 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$13.07M</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-f3gh6sb"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="" width="14" height="14" data-sentry-element="svg" data-sentry-component="SvgScales02" data-sentry-source-file="Scales02.tsx"><g stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" data-sentry-element="g" data-sentry-source-file="Scales02.tsx"><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="#fff" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="url(#scales-02_svg__a)" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path></g><defs data-sentry-element="defs" data-sentry-source-file="Scales02.tsx"><linearGradient id="scales-02_svg__a" x1="13.474" y1="1.663" x2="1.905" y2="1.221" gradientUnits="userSpaceOnUse" data-sentry-element="linearGradient" data-sentry-source-file="Scales02.tsx"><stop stop-color="#49AFE9" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop><stop offset="1" stop-color="#8FD7FF" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop></linearGradient></defs></svg><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-18_yu20q_79 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Balanced</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-q8vnma2"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;kySOL%20-%20Jito%20Restaking.svg&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 1;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;pt-fragsol.svg&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 2;"><div class="_root_czxx9_357 _icon-2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo_czxx9_308" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 3;"><div class="_root_czxx9_357 _icon-Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB_czxx9_104" style="width: 20px; height: 20px;"></div></div><div class="_showMore_1sjn5_8" style="margin-left: -8px; z-index: 4; width: 20px; height: 20px;"><p class="_root_yu20q_39 __fs-10_yu20q_112 __lh-10_yu20q_67 __weight-bold_yu20q_43 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">+21</p></div></div></span></div></td><td class="undefined" style="width: 20px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_depositActionCell_osfrj_57"><button type="button" class="_root_1a5h4_1 _root_10c50_1 _depositButton_osfrj_62 __size-medium_10c50_19 __fullWidth_10c50_34 __v3Button_10c50_11 __variant-secondary_1a5h4_36"><div class="_contentWrapper_10c50_44">Deposit</div></button><button type="button" class="_root_1a5h4_1 _root_dfltq_1 _depositIconButton_osfrj_71 __size-small_dfltq_11 __variant-secondary_1a5h4_36"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 25" class="" data-sentry-element="svg" data-sentry-component="SvgChevronRight" data-sentry-source-file="ChevronRight.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m10 8.5 4 4-4 4" data-sentry-element="path" data-sentry-source-file="ChevronRight.tsx"></path></svg></button></div></div></td></tr><tr class="__clickable_fncca_165 __underline_fncca_168"><td class="" style="width: 450px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_vaultNameCell_osfrj_38"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-So11111111111111111111111111111111111111112_czxx9_44" style="width: 30px; height: 30px;"></div></div></div><div class="_rightPart_osfrj_44"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __tabletFs-16_1w0sk_235 __tabletLh-22_1w0sk_280" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Allez SOL</p><div class="_vaultManager_osfrj_49"><img src="allezlabs.svg" alt="Risk Manager Logo" width="12" height="12"><p class="_root_1w0sk_39 __fs-12_1w0sk_112 __lh-16_1w0sk_76 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey_1w0sk_531" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Allez Labs</p></div></div></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_netAPYContainer_osfrj_88"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-green_1w0sk_516 __gradient-greenGradient_1w0sk_570" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">10.57%</p><span class="_child_17fcq_15" data-tooltip-id="id-afraz85"><div class="_textWithLightningContainer_osfrj_84"><div class="_root_19vt6_1" data-sentry-component="TextWithLightning" data-sentry-source-file="TextWithLightning.tsx"><span class=""><svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.89404 1L4.67201 8.53932C4.49018 8.86401 4.39927 9.02636 4.39845 9.16326C4.39773 9.28228 4.43437 9.39523 4.49787 9.4698C4.57091 9.55556 4.71448 9.55556 5.00162 9.55556H8.36169L7.82934 15L12.0514 7.46068C12.2332 7.13599 12.3241 6.97364 12.3249 6.83674C12.3256 6.71772 12.289 6.60477 12.2255 6.5302C12.1525 6.44444 12.0089 6.44444 11.7218 6.44444H8.36169L8.89404 1Z" fill="#FFA500"></path></svg></span></div></div></span></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-xsaiaem"><div class="_suppliedCell_osfrj_54"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __underline_1w0sk_55 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$9.65M</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-ehzokyo"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="" width="14" height="14" data-sentry-element="svg" data-sentry-component="SvgScales02" data-sentry-source-file="Scales02.tsx"><g stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" data-sentry-element="g" data-sentry-source-file="Scales02.tsx"><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="#fff" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="url(#scales-02_svg__a)" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path></g><defs data-sentry-element="defs" data-sentry-source-file="Scales02.tsx"><linearGradient id="scales-02_svg__a" x1="13.474" y1="1.663" x2="1.905" y2="1.221" gradientUnits="userSpaceOnUse" data-sentry-element="linearGradient" data-sentry-source-file="Scales02.tsx"><stop stop-color="#49AFE9" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop><stop offset="1" stop-color="#8FD7FF" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop></linearGradient></defs></svg><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-18_yu20q_79 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Balanced</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-oh2ojb5"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1_czxx9_224" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 1;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;kySOL%20-%20Jito%20Restaking.svg&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 2;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;pt-fragsol.svg&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 3;"><div class="_root_czxx9_357 _icon-2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo_czxx9_308" style="width: 20px; height: 20px;"></div></div><div class="_showMore_1sjn5_8" style="margin-left: -8px; z-index: 4; width: 20px; height: 20px;"><p class="_root_yu20q_39 __fs-10_yu20q_112 __lh-10_yu20q_67 __weight-bold_yu20q_43 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">+24</p></div></div></span></div></td><td class="undefined" style="width: 20px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_depositActionCell_osfrj_57"><button type="button" class="_root_1a5h4_1 _root_10c50_1 _depositButton_osfrj_62 __size-medium_10c50_19 __fullWidth_10c50_34 __v3Button_10c50_11 __variant-secondary_1a5h4_36"><div class="_contentWrapper_10c50_44">Deposit</div></button><button type="button" class="_root_1a5h4_1 _root_dfltq_1 _depositIconButton_osfrj_71 __size-small_dfltq_11 __variant-secondary_1a5h4_36"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 25" class="" data-sentry-element="svg" data-sentry-component="SvgChevronRight" data-sentry-source-file="ChevronRight.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m10 8.5 4 4-4 4" data-sentry-element="path" data-sentry-source-file="ChevronRight.tsx"></path></svg></button></div></div></td></tr><tr class="__clickable_fncca_165 __underline_fncca_168"><td class="" style="width: 450px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_vaultNameCell_osfrj_38"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357" style="width: 30px; height: 30px; background-image: url(&quot;GDN_USDG_Token_200x200.png&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div></div><div class="_rightPart_osfrj_44"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __tabletFs-16_1w0sk_235 __tabletLh-22_1w0sk_280" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Steakhouse USDG</p><div class="_vaultManager_osfrj_49"><img src="steakhouse.svg" alt="Risk Manager Logo" width="12" height="12"><p class="_root_1w0sk_39 __fs-12_1w0sk_112 __lh-16_1w0sk_76 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey_1w0sk_531" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Steakhouse</p></div></div></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_netAPYContainer_osfrj_88"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-green_1w0sk_516 __gradient-greenGradient_1w0sk_570" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">7.43%</p><span class="_child_17fcq_15" data-tooltip-id="id-j08y8vu"><div class="_textWithLightningContainer_osfrj_84"><div class="_root_19vt6_1" data-sentry-component="TextWithLightning" data-sentry-source-file="TextWithLightning.tsx"><span class=""><svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.89404 1L4.67201 8.53932C4.49018 8.86401 4.39927 9.02636 4.39845 9.16326C4.39773 9.28228 4.43437 9.39523 4.49787 9.4698C4.57091 9.55556 4.71448 9.55556 5.00162 9.55556H8.36169L7.82934 15L12.0514 7.46068C12.2332 7.13599 12.3241 6.97364 12.3249 6.83674C12.3256 6.71772 12.289 6.60477 12.2255 6.5302C12.1525 6.44444 12.0089 6.44444 11.7218 6.44444H8.36169L8.89404 1Z" fill="#FFA500"></path></svg></span></div></div></span></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-cl8xm3d"><div class="_suppliedCell_osfrj_54"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __underline_1w0sk_55 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$4.43M</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-jmalh69"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="" width="14" height="14" data-sentry-element="svg" data-sentry-component="SvgScales02" data-sentry-source-file="Scales02.tsx"><g stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" data-sentry-element="g" data-sentry-source-file="Scales02.tsx"><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="#fff" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="url(#scales-02_svg__a)" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path></g><defs data-sentry-element="defs" data-sentry-source-file="Scales02.tsx"><linearGradient id="scales-02_svg__a" x1="13.474" y1="1.663" x2="1.905" y2="1.221" gradientUnits="userSpaceOnUse" data-sentry-element="linearGradient" data-sentry-source-file="Scales02.tsx"><stop stop-color="#49AFE9" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop><stop offset="1" stop-color="#8FD7FF" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop></linearGradient></defs></svg><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-18_yu20q_79 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Balanced</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-ml7g6do"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo_czxx9_308" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 1;"><div class="_root_czxx9_357 _icon-Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB_czxx9_104" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 2;"><div class="_root_czxx9_357 _icon-EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v_czxx9_98" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 3;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;usds.png&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_showMore_1sjn5_8" style="margin-left: -8px; z-index: 4; width: 20px; height: 20px;"><p class="_root_yu20q_39 __fs-10_yu20q_112 __lh-10_yu20q_67 __weight-bold_yu20q_43 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">+20</p></div></div></span></div></td><td class="undefined" style="width: 20px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_depositActionCell_osfrj_57"><button type="button" class="_root_1a5h4_1 _root_10c50_1 _depositButton_osfrj_62 __size-medium_10c50_19 __fullWidth_10c50_34 __v3Button_10c50_11 __variant-secondary_1a5h4_36"><div class="_contentWrapper_10c50_44">Deposit</div></button><button type="button" class="_root_1a5h4_1 _root_dfltq_1 _depositIconButton_osfrj_71 __size-small_dfltq_11 __variant-secondary_1a5h4_36"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 25" class="" data-sentry-element="svg" data-sentry-component="SvgChevronRight" data-sentry-source-file="ChevronRight.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m10 8.5 4 4-4 4" data-sentry-element="path" data-sentry-source-file="ChevronRight.tsx"></path></svg></button></div></div></td></tr><tr class="__clickable_fncca_165 __underline_fncca_168"><td class="" style="width: 450px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_vaultNameCell_osfrj_38"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v_czxx9_98" style="width: 30px; height: 30px;"></div></div></div><div class="_rightPart_osfrj_44"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __tabletFs-16_1w0sk_235 __tabletLh-22_1w0sk_280" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Allez USDC</p><div class="_vaultManager_osfrj_49"><img src="allezlabs.svg" alt="Risk Manager Logo" width="12" height="12"><p class="_root_1w0sk_39 __fs-12_1w0sk_112 __lh-16_1w0sk_76 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey_1w0sk_531" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Allez Labs</p></div></div></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_netAPYContainer_osfrj_88"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-green_1w0sk_516 __gradient-greenGradient_1w0sk_570" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">5.61%</p><span class="_child_17fcq_15" data-tooltip-id="id-joqmwsj"><div class="_textWithLightningContainer_osfrj_84"><div class="_root_19vt6_1" data-sentry-component="TextWithLightning" data-sentry-source-file="TextWithLightning.tsx"><span class=""><svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.89404 1L4.67201 8.53932C4.49018 8.86401 4.39927 9.02636 4.39845 9.16326C4.39773 9.28228 4.43437 9.39523 4.49787 9.4698C4.57091 9.55556 4.71448 9.55556 5.00162 9.55556H8.36169L7.82934 15L12.0514 7.46068C12.2332 7.13599 12.3241 6.97364 12.3249 6.83674C12.3256 6.71772 12.289 6.60477 12.2255 6.5302C12.1525 6.44444 12.0089 6.44444 11.7218 6.44444H8.36169L8.89404 1Z" fill="#FFA500"></path></svg></span></div></div></span></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-duqeo57"><div class="_suppliedCell_osfrj_54"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __underline_1w0sk_55 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$4.35M</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-9xfasn7"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="" width="14" height="14" data-sentry-element="svg" data-sentry-component="SvgScales02" data-sentry-source-file="Scales02.tsx"><g stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" data-sentry-element="g" data-sentry-source-file="Scales02.tsx"><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="#fff" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="url(#scales-02_svg__a)" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path></g><defs data-sentry-element="defs" data-sentry-source-file="Scales02.tsx"><linearGradient id="scales-02_svg__a" x1="13.474" y1="1.663" x2="1.905" y2="1.221" gradientUnits="userSpaceOnUse" data-sentry-element="linearGradient" data-sentry-source-file="Scales02.tsx"><stop stop-color="#49AFE9" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop><stop offset="1" stop-color="#8FD7FF" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop></linearGradient></defs></svg><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-18_yu20q_79 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Balanced</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-3bs8xl7"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo_czxx9_308" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 1;"><div class="_root_czxx9_357 _icon-Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB_czxx9_104" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 2;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;usds.png&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 3;"><div class="_root_czxx9_357 _icon-3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh_czxx9_50" style="width: 20px; height: 20px;"></div></div><div class="_showMore_1sjn5_8" style="margin-left: -8px; z-index: 4; width: 20px; height: 20px;"><p class="_root_yu20q_39 __fs-10_yu20q_112 __lh-10_yu20q_67 __weight-bold_yu20q_43 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">+30</p></div></div></span></div></td><td class="undefined" style="width: 20px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_depositActionCell_osfrj_57"><button type="button" class="_root_1a5h4_1 _root_10c50_1 _depositButton_osfrj_62 __size-medium_10c50_19 __fullWidth_10c50_34 __v3Button_10c50_11 __variant-secondary_1a5h4_36"><div class="_contentWrapper_10c50_44">Deposit</div></button><button type="button" class="_root_1a5h4_1 _root_dfltq_1 _depositIconButton_osfrj_71 __size-small_dfltq_11 __variant-secondary_1a5h4_36"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 25" class="" data-sentry-element="svg" data-sentry-component="SvgChevronRight" data-sentry-source-file="ChevronRight.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m10 8.5 4 4-4 4" data-sentry-element="path" data-sentry-source-file="ChevronRight.tsx"></path></svg></button></div></div></td></tr><tr class="__clickable_fncca_165 __underline_fncca_168"><td class="" style="width: 450px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_vaultNameCell_osfrj_38"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v_czxx9_98" style="width: 30px; height: 30px;"></div></div></div><div class="_rightPart_osfrj_44"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __tabletFs-16_1w0sk_235 __tabletLh-22_1w0sk_280" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">MEV Capital USDC</p><div class="_vaultManager_osfrj_49"><img src="mevcapital.png" alt="Risk Manager Logo" width="12" height="12"><p class="_root_1w0sk_39 __fs-12_1w0sk_112 __lh-16_1w0sk_76 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey_1w0sk_531" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">MEV Capital</p></div></div></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_netAPYContainer_osfrj_88"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-green_1w0sk_516 __gradient-greenGradient_1w0sk_570" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">5.28%</p></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-ymzda3g"><div class="_suppliedCell_osfrj_54"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __underline_1w0sk_55 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$1.22M</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-6kn9h2t"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="" width="14" height="14" data-sentry-element="svg" data-sentry-component="SvgScales02" data-sentry-source-file="Scales02.tsx"><g stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" data-sentry-element="g" data-sentry-source-file="Scales02.tsx"><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="#fff" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="url(#scales-02_svg__a)" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path></g><defs data-sentry-element="defs" data-sentry-source-file="Scales02.tsx"><linearGradient id="scales-02_svg__a" x1="13.474" y1="1.663" x2="1.905" y2="1.221" gradientUnits="userSpaceOnUse" data-sentry-element="linearGradient" data-sentry-source-file="Scales02.tsx"><stop stop-color="#49AFE9" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop><stop offset="1" stop-color="#8FD7FF" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop></linearGradient></defs></svg><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-18_yu20q_79 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Balanced</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-hkhb8rg"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo_czxx9_308" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 1;"><div class="_root_czxx9_357 _icon-Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB_czxx9_104" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 2;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;usds.png&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 3;"><div class="_root_czxx9_357 _icon-27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4_czxx9_351" style="width: 20px; height: 20px;"></div></div><div class="_showMore_1sjn5_8" style="margin-left: -8px; z-index: 4; width: 20px; height: 20px;"><p class="_root_yu20q_39 __fs-10_yu20q_112 __lh-10_yu20q_67 __weight-bold_yu20q_43 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">+18</p></div></div></span></div></td><td class="undefined" style="width: 20px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_depositActionCell_osfrj_57"><button type="button" class="_root_1a5h4_1 _root_10c50_1 _depositButton_osfrj_62 __size-medium_10c50_19 __fullWidth_10c50_34 __v3Button_10c50_11 __variant-secondary_1a5h4_36"><div class="_contentWrapper_10c50_44">Deposit</div></button><button type="button" class="_root_1a5h4_1 _root_dfltq_1 _depositIconButton_osfrj_71 __size-small_dfltq_11 __variant-secondary_1a5h4_36"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 25" class="" data-sentry-element="svg" data-sentry-component="SvgChevronRight" data-sentry-source-file="ChevronRight.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m10 8.5 4 4-4 4" data-sentry-element="path" data-sentry-source-file="ChevronRight.tsx"></path></svg></button></div></div></td></tr><tr class="__clickable_fncca_165 __underline_fncca_168"><td class="" style="width: 450px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_vaultNameCell_osfrj_38"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-So11111111111111111111111111111111111111112_czxx9_44" style="width: 30px; height: 30px;"></div></div></div><div class="_rightPart_osfrj_44"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __tabletFs-16_1w0sk_235 __tabletLh-22_1w0sk_280" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Re7 SOL</p><div class="_vaultManager_osfrj_49"><img src="re7.svg" alt="Risk Manager Logo" width="12" height="12"><p class="_root_1w0sk_39 __fs-12_1w0sk_112 __lh-16_1w0sk_76 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey_1w0sk_531" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Re7</p></div></div></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_netAPYContainer_osfrj_88"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-green_1w0sk_516 __gradient-greenGradient_1w0sk_570" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">2.88%</p><span class="_child_17fcq_15" data-tooltip-id="id-ya6t6bl"><div class="_textWithLightningContainer_osfrj_84"><div class="_root_19vt6_1" data-sentry-component="TextWithLightning" data-sentry-source-file="TextWithLightning.tsx"><span class=""><svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.89404 1L4.67201 8.53932C4.49018 8.86401 4.39927 9.02636 4.39845 9.16326C4.39773 9.28228 4.43437 9.39523 4.49787 9.4698C4.57091 9.55556 4.71448 9.55556 5.00162 9.55556H8.36169L7.82934 15L12.0514 7.46068C12.2332 7.13599 12.3241 6.97364 12.3249 6.83674C12.3256 6.71772 12.289 6.60477 12.2255 6.5302C12.1525 6.44444 12.0089 6.44444 11.7218 6.44444H8.36169L8.89404 1Z" fill="#FFA500"></path></svg></span></div></div></span></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-vkiacph"><div class="_suppliedCell_osfrj_54"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __underline_1w0sk_55 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$1.10M</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-36fio5v"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="" width="14" height="14" data-sentry-element="svg" data-sentry-component="SvgScales02" data-sentry-source-file="Scales02.tsx"><g stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" data-sentry-element="g" data-sentry-source-file="Scales02.tsx"><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="#fff" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="url(#scales-02_svg__a)" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path></g><defs data-sentry-element="defs" data-sentry-source-file="Scales02.tsx"><linearGradient id="scales-02_svg__a" x1="13.474" y1="1.663" x2="1.905" y2="1.221" gradientUnits="userSpaceOnUse" data-sentry-element="linearGradient" data-sentry-source-file="Scales02.tsx"><stop stop-color="#49AFE9" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop><stop offset="1" stop-color="#8FD7FF" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop></linearGradient></defs></svg><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-18_yu20q_79 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Balanced</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-f39mmrx">—</span></div></td><td class="undefined" style="width: 20px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_depositActionCell_osfrj_57"><button type="button" class="_root_1a5h4_1 _root_10c50_1 _depositButton_osfrj_62 __size-medium_10c50_19 __fullWidth_10c50_34 __v3Button_10c50_11 __variant-secondary_1a5h4_36"><div class="_contentWrapper_10c50_44">Deposit</div></button><button type="button" class="_root_1a5h4_1 _root_dfltq_1 _depositIconButton_osfrj_71 __size-small_dfltq_11 __variant-secondary_1a5h4_36"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 25" class="" data-sentry-element="svg" data-sentry-component="SvgChevronRight" data-sentry-source-file="ChevronRight.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m10 8.5 4 4-4 4" data-sentry-element="path" data-sentry-source-file="ChevronRight.tsx"></path></svg></button></div></div></td></tr><tr class="__clickable_fncca_165 __underline_fncca_168"><td class="" style="width: 450px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_vaultNameCell_osfrj_38"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB_czxx9_104" style="width: 30px; height: 30px;"></div></div></div><div class="_rightPart_osfrj_44"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __tabletFs-16_1w0sk_235 __tabletLh-22_1w0sk_280" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Allez USDT</p><div class="_vaultManager_osfrj_49"><img src="allezlabs.svg" alt="Risk Manager Logo" width="12" height="12"><p class="_root_1w0sk_39 __fs-12_1w0sk_112 __lh-16_1w0sk_76 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey_1w0sk_531" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Allez Labs</p></div></div></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_netAPYContainer_osfrj_88"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-green_1w0sk_516 __gradient-greenGradient_1w0sk_570" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">5.96%</p></div></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-l3m3bzr"><div class="_suppliedCell_osfrj_54"><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-18_1w0sk_79 __weight-medium_1w0sk_46 __underline_1w0sk_55 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">$307.55K</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-j1j9rfd"><div class="_root_13var_1 " data-sentry-component="Tag" data-sentry-source-file="Tag.tsx"><svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="" width="14" height="14" data-sentry-element="svg" data-sentry-component="SvgScales02" data-sentry-source-file="Scales02.tsx"><g stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" data-sentry-element="g" data-sentry-source-file="Scales02.tsx"><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="#fff" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path><path d="M2.14 8.083h3.5m4.083 0h3.5m-5.542-3.5v8.167m0-8.167c.806 0 1.458-.653 1.458-1.458M7.681 4.583a1.458 1.458 0 0 1-1.458-1.458M3.014 12.75h9.334M3.014 3.125h3.209m0 0a1.458 1.458 0 1 1 2.916 0m0 0h3.209M5.86 8.863c-.233.895-1.028 1.553-1.972 1.553-.943 0-1.738-.658-1.971-1.553-.02-.073-.03-.11-.03-.256 0-.09.033-.296.061-.381.047-.138.098-.216.199-.373l1.741-2.686 1.742 2.686c.101.157.152.235.199.373.028.085.061.291.06.38 0 .147-.01.184-.029.257Zm7.584 0c-.234.895-1.028 1.553-1.972 1.553S9.735 9.758 9.5 8.863a.806.806 0 0 1-.03-.256c0-.09.033-.296.062-.381.046-.138.097-.216.198-.373l1.742-2.686 1.741 2.686c.101.157.152.235.199.373.028.085.062.291.061.38a.808.808 0 0 1-.03.257Z" stroke="url(#scales-02_svg__a)" data-sentry-element="path" data-sentry-source-file="Scales02.tsx"></path></g><defs data-sentry-element="defs" data-sentry-source-file="Scales02.tsx"><linearGradient id="scales-02_svg__a" x1="13.474" y1="1.663" x2="1.905" y2="1.221" gradientUnits="userSpaceOnUse" data-sentry-element="linearGradient" data-sentry-source-file="Scales02.tsx"><stop stop-color="#49AFE9" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop><stop offset="1" stop-color="#8FD7FF" data-sentry-element="stop" data-sentry-source-file="Scales02.tsx"></stop></linearGradient></defs></svg><p class="_root_yu20q_39 __fs-14_yu20q_118 __lh-18_yu20q_79 __weight-medium_yu20q_46 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Balanced</p></div></span></div></td><td class="" style="width: 165px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><span class="_child_17fcq_15" data-tooltip-id="id-w2qsiif"><div class="_root_1sjn5_1"><div class="_tokenItem_1sjn5_5" style="margin-left: 0px; z-index: 0;"><div class="_root_czxx9_357 _icon-2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo_czxx9_308" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 1;"><div class="_root_czxx9_357 _icon-EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v_czxx9_98" style="width: 20px; height: 20px;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 2;"><div class="_root_czxx9_357" style="width: 20px; height: 20px; background-image: url(&quot;usds.png&quot;); background-repeat: no-repeat; background-position: center center; background-size: contain;"></div></div><div class="_tokenItem_1sjn5_5" style="margin-left: -8px; z-index: 3;"><div class="_root_czxx9_357 _icon-3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh_czxx9_50" style="width: 20px; height: 20px;"></div></div><div class="_showMore_1sjn5_8" style="margin-left: -8px; z-index: 4; width: 20px; height: 20px;"><p class="_root_yu20q_39 __fs-10_yu20q_112 __lh-10_yu20q_67 __weight-bold_yu20q_43 __textAlign-left_yu20q_493" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">+19</p></div></div></span></div></td><td class="undefined" style="width: 20px; position: relative; z-index: 0;"><div class="_cellContent_fncca_186"><div class="_depositActionCell_osfrj_57"><button type="button" class="_root_1a5h4_1 _root_10c50_1 _depositButton_osfrj_62 __size-medium_10c50_19 __fullWidth_10c50_34 __v3Button_10c50_11 __variant-secondary_1a5h4_36"><div class="_contentWrapper_10c50_44">Deposit</div></button><button type="button" class="_root_1a5h4_1 _root_dfltq_1 _depositIconButton_osfrj_71 __size-small_dfltq_11 __variant-secondary_1a5h4_36"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 25" class="" data-sentry-element="svg" data-sentry-component="SvgChevronRight" data-sentry-source-file="ChevronRight.tsx"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m10 8.5 4 4-4 4" data-sentry-element="path" data-sentry-source-file="ChevronRight.tsx"></path></svg></button></div></div></td></tr></tbody></table></div></div><div class="_moreVaultsComingSoon_osfrj_92"><div class="_root_1ok6b_1 _flex1_osfrj_98 __variant-horizontal_1ok6b_4" data-sentry-component="Divider" data-sentry-source-file="Divider.tsx"></div><p class="_root_1w0sk_39 __fs-14_1w0sk_115 __lh-20_1w0sk_82 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558 __color-grey-deep_1w0sk_543" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">More Vaults Coming Soon</p><div class="_root_1ok6b_1 _flex1_osfrj_98 __variant-horizontal_1ok6b_4" data-sentry-component="Divider" data-sentry-source-file="Divider.tsx"></div></div></div></div></div></div></div><footer class="_footer_1kgcn_61"><div class="_root_16nxd_1" data-sentry-component="Footer" data-sentry-source-file="Footer.tsx"><div class="_grid_16nxd_6"><div class="leftCol"><div class="_logoAndSocials_16nxd_25"><div class="_socials_16nxd_37"><div class="_icon_16nxd_42"><a href="https://twitter.com/KaminoFinance" target="_blank" rel="noreferrer"><img alt="twitter" src="548841a6dbc0d86e27b20a9376e57be0c04720ab.svg"></a></div><div class="_icon_16nxd_42"><a href="https://discord.com/invite/kaminofinance" target="_blank" rel="noreferrer"><img alt="discord" src="6d799fbde3f360814940eb2383eae9b42b0c6418.svg"></a></div><div class="_icon_16nxd_42"><a href="https://t.me/+DVzNEEQqiSRjODg0" target="_blank" rel="noreferrer"><img alt="telegram" src="5ae711b1251af59bec0a80687e0a4aa2b10bdb00.svg"></a></div><div class="_icon_16nxd_42"><a href="https://github.com/Kamino-Finance" target="_blank" rel="noreferrer"><img alt="github" src="c387ec01285b83e1949e893772fce45a06f0235d.svg"></a></div></div></div></div><div class="_rightCol_16nxd_16"><div class="_linksGrid_16nxd_45"><a class="_link_16nxd_45" target="_blank" href="https://risk.kamino.finance/" rel="noreferrer"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="" width="18" height="18" data-sentry-element="svg" data-sentry-source-file="ChartBarVertical.tsx" data-sentry-component="SvgChartBarVertical"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 11H4a1 1 0 0 0-1 1v8h6v-9Zm11-3h-5v12h6V9a1 1 0 0 0-1-1Zm-6-4h-4a1 1 0 0 0-1 1v15h6V5a1 1 0 0 0-1-1Z" data-sentry-element="path" data-sentry-source-file="ChartBarVertical.tsx"></path></svg><p class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Risk dashboard</p><svg width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg" class="" data-sentry-element="svg" data-sentry-source-file="LinkOut.tsx" data-sentry-component="SvgLinkOut"><path d="M8.333 4.166H5a.833.833 0 0 0-.833.833v10c0 .46.373.834.833.834h10c.46 0 .833-.373.833-.834v-3.333" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="path" data-sentry-source-file="LinkOut.tsx"></path><path d="M16.667 7.5V3.335H12.5M10.833 9.167l5.834-5.833" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="path" data-sentry-source-file="LinkOut.tsx"></path></svg></a><a class="_link_16nxd_45" target="_blank" href="https://docs.kamino.finance/" rel="noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="" data-sentry-element="svg" data-sentry-source-file="Folder.tsx" data-sentry-component="SvgFolder"><path d="m13 7-1.116-2.231c-.32-.642-.481-.963-.72-1.198a2 2 0 0 0-.748-.462C10.1 3 9.74 3 9.022 3H5.2c-1.12 0-1.68 0-2.108.218a2 2 0 0 0-.874.874C2 4.52 2 5.08 2 6.2V7m0 0h15.2c1.68 0 2.52 0 3.162.327a3 3 0 0 1 1.311 1.311C22 9.28 22 10.12 22 11.8v4.4c0 1.68 0 2.52-.327 3.162a3 3 0 0 1-1.311 1.311C19.72 21 18.88 21 17.2 21H6.8c-1.68 0-2.52 0-3.162-.327a3 3 0 0 1-1.311-1.311C2 18.72 2 17.88 2 16.2V7Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="path" data-sentry-source-file="Folder.tsx"></path></svg><p class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Docs</p><svg width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg" class="" data-sentry-element="svg" data-sentry-source-file="LinkOut.tsx" data-sentry-component="SvgLinkOut"><path d="M8.333 4.166H5a.833.833 0 0 0-.833.833v10c0 .46.373.834.833.834h10c.46 0 .833-.373.833-.834v-3.333" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="path" data-sentry-source-file="LinkOut.tsx"></path><path d="M16.667 7.5V3.335H12.5M10.833 9.167l5.834-5.833" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="path" data-sentry-source-file="LinkOut.tsx"></path></svg></a><a class="_link_16nxd_45" target="_blank" href="https://app.kamino.finance/terms" rel="noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="" data-sentry-element="svg" data-sentry-source-file="File05.tsx" data-sentry-component="SvgFile05"><path d="M14 2.27V6.4c0 .56 0 .84.109 1.054a1 1 0 0 0 .437.437c.214.11.494.11 1.054.11h4.13M14 17H8m8-4H8m12-3.012V17.2c0 1.68 0 2.52-.327 3.162a3 3 0 0 1-1.311 1.311C17.72 22 16.88 22 15.2 22H8.8c-1.68 0-2.52 0-3.162-.327a3 3 0 0 1-1.311-1.311C4 19.72 4 18.88 4 17.2V6.8c0-1.68 0-2.52.327-3.162a3 3 0 0 1 1.311-1.311C6.28 2 7.12 2 8.8 2h3.212c.733 0 1.1 0 1.446.083.306.073.598.195.867.36.303.185.562.444 1.08.963l3.19 3.188c.518.519.777.778.963 1.081a3 3 0 0 1 .36.867c.082.346.082.712.082 1.446Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="path" data-sentry-source-file="File05.tsx"></path></svg><p class="_root_1w0sk_39 __fs-16_1w0sk_118 __lh-22_1w0sk_85 __weight-medium_1w0sk_46 __textAlign-left_1w0sk_558" data-sentry-element="Tag" data-sentry-component="Text" data-sentry-source-file="Typography.tsx">Terms</p><svg width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg" class="" data-sentry-element="svg" data-sentry-source-file="LinkOut.tsx" data-sentry-component="SvgLinkOut"><path d="M8.333 4.166H5a.833.833 0 0 0-.833.833v10c0 .46.373.834.833.834h10c.46 0 .833-.373.833-.834v-3.333" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="path" data-sentry-source-file="LinkOut.tsx"></path><path d="M16.667 7.5V3.335H12.5M10.833 9.167l5.834-5.833" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-sentry-element="path" data-sentry-source-file="LinkOut.tsx"></path></svg></a></div></div></div></div></footer></div><svg data-sentry-element="svg" data-sentry-component="SvgGradients" data-sentry-source-file="SvgGradients.tsx" style="position: absolute; width: 0px; height: 0px;"><defs data-sentry-element="defs" data-sentry-source-file="SvgGradients.tsx"><linearGradient id="goldenStarGradient" x1="8.00016" y1="2.00098" x2="13.7173" y2="5.09153" gradientUnits="userSpaceOnUse" data-sentry-element="linearGradient" data-sentry-source-file="SvgGradients.tsx"><stop stop-color="#FFD37F" data-sentry-element="stop" data-sentry-source-file="SvgGradients.tsx"></stop><stop offset="1" stop-color="#D6971E" data-sentry-element="stop" data-sentry-source-file="SvgGradients.tsx"></stop></linearGradient></defs></svg></div>
+
+
+</body></html>
